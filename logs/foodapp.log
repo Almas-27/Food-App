@@ -1,0 +1,260 @@
+2026-05-24T00:43:37.983+05:30  INFO 832 --- [restartedMain] Food.App.demo.DemoApplication            : Starting DemoApplication using Java 17.0.9 with PID 832 (C:\Users\skalm\Downloads\Food APP\Food APP\target\classes started by skalm in C:\Users\skalm\Downloads\Food APP\Food APP)
+2026-05-24T00:43:37.993+05:30  INFO 832 --- [restartedMain] Food.App.demo.DemoApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-05-24T00:43:38.133+05:30  INFO 832 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-24T00:43:38.135+05:30  INFO 832 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-24T00:43:39.349+05:30  INFO 832 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-24T00:43:39.469+05:30  INFO 832 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 105 ms. Found 6 JPA repository interfaces.
+2026-05-24T00:43:40.434+05:30  INFO 832 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-24T00:43:40.457+05:30  INFO 832 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-24T00:43:40.458+05:30  INFO 832 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24T00:43:40.540+05:30  INFO 832 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2402 ms
+2026-05-24T00:43:40.773+05:30  INFO 832 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-24T00:43:40.854+05:30  INFO 832 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-24T00:43:41.547+05:30  INFO 832 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-24T00:43:41.609+05:30  INFO 832 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-24T00:43:42.095+05:30  INFO 832 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1357530c
+2026-05-24T00:43:42.097+05:30  INFO 832 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-24T00:43:42.217+05:30  INFO 832 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/foodapp]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: foodapp/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-24T00:43:43.885+05:30  INFO 832 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-24T00:43:45.242+05:30  INFO 832 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-24T00:43:45.379+05:30  INFO 832 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-24T00:43:45.919+05:30  INFO 832 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-05-24T00:43:46.192+05:30  WARN 832 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-24T00:43:47.356+05:30  INFO 832 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-24T00:43:47.365+05:30  INFO 832 --- [restartedMain] Food.App.demo.DemoApplication            : Started DemoApplication in 10.371 seconds (process running for 11.362)
+2026-05-24T00:43:48.007+05:30  INFO 832 --- [restartedMain] Food.App.demo.config.DataSeeder          : Seeding users...
+2026-05-24T00:43:48.306+05:30  INFO 832 --- [restartedMain] Food.App.demo.config.DataSeeder          : Seeded admin (admin/admin123) and user (user/user123)
+2026-05-24T00:43:48.320+05:30  INFO 832 --- [restartedMain] Food.App.demo.config.DataSeeder          : Seeding restaurants and menu items...
+2026-05-24T00:43:48.378+05:30  INFO 832 --- [restartedMain] Food.App.demo.config.DataSeeder          : Seeded 2 restaurants and 6 menu items.
+2026-05-24T00:50:02.577+05:30  INFO 832 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24T00:50:02.578+05:30  INFO 832 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-24T00:50:02.580+05:30  INFO 832 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-24T00:50:02.708+05:30  INFO 832 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:02.892+05:30  INFO 832 --- [http-nio-8080-exec-2] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:12.535+05:30  INFO 832 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:12.591+05:30  INFO 832 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:19.522+05:30  INFO 832 --- [http-nio-8080-exec-4] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T00:50:19.552+05:30  INFO 832 --- [http-nio-8080-exec-5] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T00:50:19.555+05:30  INFO 832 --- [http-nio-8080-exec-6] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T00:50:19.704+05:30  INFO 832 --- [http-nio-8080-exec-7] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T00:50:42.490+05:30  INFO 832 --- [http-nio-8080-exec-9] Food.App.demo.service.UserService        : Authenticating user: admin
+2026-05-24T00:50:42.768+05:30  INFO 832 --- [http-nio-8080-exec-9] Food.App.demo.service.UserService        : User admin authenticated successfully
+2026-05-24T00:50:42.946+05:30  INFO 832 --- [http-nio-8080-exec-4] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:42.950+05:30  INFO 832 --- [http-nio-8080-exec-1] Food.App.demo.service.CartService        : Fetching cart for user: admin
+2026-05-24T00:50:42.979+05:30  INFO 832 --- [http-nio-8080-exec-5] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:52.668+05:30  INFO 832 --- [http-nio-8080-exec-8] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 2
+2026-05-24T00:50:52.695+05:30  INFO 832 --- [http-nio-8080-exec-9] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 2
+2026-05-24T00:50:52.704+05:30  INFO 832 --- [http-nio-8080-exec-2] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 2
+2026-05-24T00:50:52.733+05:30  INFO 832 --- [http-nio-8080-exec-3] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 2
+2026-05-24T00:50:57.251+05:30  INFO 832 --- [http-nio-8080-exec-5] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T00:50:57.309+05:30  INFO 832 --- [http-nio-8080-exec-6] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T00:50:58.321+05:30  INFO 832 --- [http-nio-8080-exec-10] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:58.344+05:30  INFO 832 --- [http-nio-8080-exec-9] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T00:50:58.349+05:30  INFO 832 --- [http-nio-8080-exec-3] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T00:50:58.356+05:30  INFO 832 --- [http-nio-8080-exec-1] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T00:50:58.378+05:30  INFO 832 --- [http-nio-8080-exec-5] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T00:50:58.386+05:30  INFO 832 --- [http-nio-8080-exec-6] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T00:50:58.417+05:30  INFO 832 --- [http-nio-8080-exec-7] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T12:48:13.185+05:30  INFO 12200 --- [restartedMain] Food.App.demo.DemoApplication            : Starting DemoApplication using Java 17.0.9 with PID 12200 (C:\Users\skalm\Downloads\Food APP\Food APP\target\classes started by skalm in C:\Users\skalm\Downloads\Food APP\Food APP)
+2026-05-24T12:48:13.202+05:30  INFO 12200 --- [restartedMain] Food.App.demo.DemoApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-05-24T12:48:13.471+05:30  INFO 12200 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-24T12:48:13.474+05:30  INFO 12200 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-24T12:48:18.316+05:30  INFO 12200 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-24T12:48:18.567+05:30  INFO 12200 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 220 ms. Found 6 JPA repository interfaces.
+2026-05-24T12:48:21.834+05:30  INFO 12200 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-24T12:48:21.912+05:30  INFO 12200 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-24T12:48:21.915+05:30  INFO 12200 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24T12:48:22.235+05:30  INFO 12200 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 8757 ms
+2026-05-24T12:48:23.030+05:30  INFO 12200 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-24T12:48:23.314+05:30  INFO 12200 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-24T12:48:25.670+05:30  INFO 12200 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-24T12:48:25.937+05:30  INFO 12200 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-24T12:48:27.145+05:30  INFO 12200 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@61717f5f
+2026-05-24T12:48:27.152+05:30  INFO 12200 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-24T12:48:27.543+05:30  INFO 12200 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/foodapp]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: foodapp/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-24T12:48:31.321+05:30  INFO 12200 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-24T12:48:31.678+05:30  INFO 12200 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-24T12:48:31.953+05:30  INFO 12200 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-24T12:48:33.352+05:30  INFO 12200 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-05-24T12:48:34.241+05:30  WARN 12200 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-24T12:48:37.167+05:30  INFO 12200 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-24T12:48:37.204+05:30  INFO 12200 --- [restartedMain] Food.App.demo.DemoApplication            : Started DemoApplication in 25.79 seconds (process running for 27.825)
+2026-05-24T14:02:56.471+05:30  WARN 12200 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h6m29s100ms923µs800ns).
+2026-05-24T14:04:15.191+05:30  INFO 18856 --- [restartedMain] Food.App.demo.DemoApplication            : Starting DemoApplication using Java 17.0.9 with PID 18856 (C:\Users\skalm\Downloads\Food APP\Food APP\target\classes started by skalm in C:\Users\skalm\Downloads\Food APP\Food APP)
+2026-05-24T14:04:15.198+05:30  INFO 18856 --- [restartedMain] Food.App.demo.DemoApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-05-24T14:04:15.308+05:30  INFO 18856 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-24T14:04:15.309+05:30  INFO 18856 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-24T14:04:16.659+05:30  INFO 18856 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-24T14:04:16.845+05:30  INFO 18856 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 165 ms. Found 6 JPA repository interfaces.
+2026-05-24T14:04:18.343+05:30  INFO 18856 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-24T14:04:18.368+05:30  INFO 18856 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-24T14:04:18.369+05:30  INFO 18856 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24T14:04:18.453+05:30  INFO 18856 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3142 ms
+2026-05-24T14:04:18.690+05:30  INFO 18856 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-24T14:04:18.786+05:30  INFO 18856 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-24T14:04:20.625+05:30  INFO 18856 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-24T14:04:20.735+05:30  INFO 18856 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-24T14:04:21.588+05:30  INFO 18856 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6ad6df1a
+2026-05-24T14:04:21.597+05:30  INFO 18856 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-24T14:04:21.871+05:30  INFO 18856 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/foodapp]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: foodapp/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-24T14:04:25.246+05:30  INFO 18856 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-24T14:04:25.521+05:30  INFO 18856 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-24T14:04:25.706+05:30  INFO 18856 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-24T14:04:26.530+05:30  INFO 18856 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-05-24T14:04:26.918+05:30  WARN 18856 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-24T14:04:28.604+05:30  INFO 18856 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-24T14:04:28.617+05:30  INFO 18856 --- [restartedMain] Food.App.demo.DemoApplication            : Started DemoApplication in 14.549 seconds (process running for 15.617)
+2026-05-24T14:04:41.752+05:30  INFO 18856 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24T14:04:41.753+05:30  INFO 18856 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-24T14:04:41.756+05:30  INFO 18856 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-24T14:04:41.870+05:30  INFO 18856 --- [http-nio-8080-exec-2] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:04:42.136+05:30  INFO 18856 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:04:58.764+05:30  INFO 18856 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:04:58.782+05:30  INFO 18856 --- [http-nio-8080-exec-4] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:05:05.677+05:30  INFO 18856 --- [http-nio-8080-exec-5] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T14:05:05.710+05:30  INFO 18856 --- [http-nio-8080-exec-6] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T14:05:05.717+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:05:05.895+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:05:19.343+05:30  INFO 18856 --- [http-nio-8080-exec-10] Food.App.demo.service.UserService        : Authenticating user: ghjjhhg
+2026-05-24T14:05:19.591+05:30  WARN 18856 --- [http-nio-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2026-05-24T14:05:32.828+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.UserService        : Authenticating user: user
+2026-05-24T14:05:33.029+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.UserService        : User user authenticated successfully
+2026-05-24T14:05:33.194+05:30  INFO 18856 --- [http-nio-8080-exec-7] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:05:33.198+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:05:33.229+05:30  INFO 18856 --- [http-nio-8080-exec-8] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:05:37.422+05:30  INFO 18856 --- [http-nio-8080-exec-2] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 2
+2026-05-24T14:05:37.450+05:30  INFO 18856 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 2
+2026-05-24T14:05:37.457+05:30  INFO 18856 --- [http-nio-8080-exec-5] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 2
+2026-05-24T14:05:37.486+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 2
+2026-05-24T14:05:38.474+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.CartService        : Adding menu item 5 to cart for user: user
+2026-05-24T14:05:38.620+05:30  INFO 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:05:39.545+05:30  INFO 18856 --- [http-nio-8080-exec-2] Food.App.demo.service.CartService        : Adding menu item 4 to cart for user: user
+2026-05-24T14:05:39.597+05:30  INFO 18856 --- [http-nio-8080-exec-3] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:05:51.203+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.CartService        : Updating cart item 1 quantity to 2 for user: user
+2026-05-24T14:05:51.276+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:05:53.364+05:30  INFO 18856 --- [http-nio-8080-exec-2] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:05:53.390+05:30  INFO 18856 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:05:55.276+05:30  INFO 18856 --- [http-nio-8080-exec-6] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T14:05:55.303+05:30  INFO 18856 --- [http-nio-8080-exec-7] F.App.demo.service.RestaurantService     : Fetching restaurant by id: 1
+2026-05-24T14:05:55.311+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:05:55.339+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:05:56.498+05:30  INFO 18856 --- [http-nio-8080-exec-2] Food.App.demo.service.CartService        : Adding menu item 3 to cart for user: user
+2026-05-24T14:05:56.554+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:05:59.654+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.CartService        : Adding menu item 2 to cart for user: user
+2026-05-24T14:05:59.707+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:06:07.161+05:30  INFO 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.CartService        : Updating cart item 3 quantity to 2 for user: user
+2026-05-24T14:06:07.202+05:30  INFO 18856 --- [http-nio-8080-exec-10] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:06:09.008+05:30  INFO 18856 --- [http-nio-8080-exec-3] Food.App.demo.service.CartService        : Updating cart item 2 quantity to 2 for user: user
+2026-05-24T14:06:09.045+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:06:10.342+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.CartService        : Updating cart item 4 quantity to 2 for user: user
+2026-05-24T14:06:10.377+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:06:16.215+05:30  INFO 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.OrderService       : User user is placing an order
+2026-05-24T14:06:16.283+05:30  INFO 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.OrderService       : Order #1 placed successfully for user: user
+2026-05-24T14:06:18.493+05:30 ERROR 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.EmailService       : Failed to send email to user@foodapp.com. Error: Authentication failed. Logging email instead:
+Subject: Order Confirmed - FoodApp #1
+Body: Hello,
+
+Your order #1 has been successfully placed. Total amount: $85.92.
+
+Thank you for ordering with us!
+
+Best regards,
+FoodApp Team
+2026-05-24T14:06:18.558+05:30  INFO 18856 --- [http-nio-8080-exec-10] Food.App.demo.service.CartService        : Clearing cart for user: user
+2026-05-24T14:06:18.621+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.OrderService       : Fetching order history for user: user
+2026-05-24T14:06:18.692+05:30  INFO 18856 --- [http-nio-8080-exec-5] Food.App.demo.service.OrderService       : Fetching order history for user: user
+2026-05-24T14:06:46.143+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.UserService        : Authenticating user: admin
+2026-05-24T14:06:46.270+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.UserService        : User admin authenticated successfully
+2026-05-24T14:06:46.325+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.CartService        : Fetching cart for user: admin
+2026-05-24T14:06:46.336+05:30  INFO 18856 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:06:46.356+05:30  INFO 18856 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:06:49.431+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T14:06:49.470+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T14:06:52.394+05:30  INFO 18856 --- [http-nio-8080-exec-10] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:06:52.420+05:30  INFO 18856 --- [http-nio-8080-exec-8] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:06:52.425+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T14:06:52.430+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:06:52.461+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:06:52.471+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.OrderService       : Fetching order history for user: admin
+2026-05-24T14:06:52.490+05:30  INFO 18856 --- [http-nio-8080-exec-9] Food.App.demo.service.MenuItemService    : Fetching menu items for restaurant: 1
+2026-05-24T14:07:06.222+05:30  INFO 18856 --- [http-nio-8080-exec-10] Food.App.demo.service.OrderService       : Admin updating status of order #1 to DELIVERED
+2026-05-24T14:07:21.908+05:30  INFO 18856 --- [http-nio-8080-exec-5] Food.App.demo.service.UserService        : Authenticating user: user
+2026-05-24T14:07:22.033+05:30  INFO 18856 --- [http-nio-8080-exec-5] Food.App.demo.service.UserService        : User user authenticated successfully
+2026-05-24T14:07:22.096+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T14:07:22.098+05:30  INFO 18856 --- [http-nio-8080-exec-7] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:07:22.136+05:30  INFO 18856 --- [http-nio-8080-exec-9] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:07:26.024+05:30  INFO 18856 --- [http-nio-8080-exec-3] Food.App.demo.service.OrderService       : Fetching order history for user: user
+2026-05-24T14:07:26.059+05:30  INFO 18856 --- [http-nio-8080-exec-5] Food.App.demo.service.OrderService       : Fetching order history for user: user
+2026-05-24T14:07:31.311+05:30  INFO 18856 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:07:31.338+05:30  INFO 18856 --- [http-nio-8080-exec-4] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T14:52:18.821+05:30  WARN 18856 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m26s292ms878µs500ns).
+2026-05-24T15:32:57.223+05:30  INFO 18856 --- [http-nio-8080-exec-8] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T15:32:57.225+05:30  INFO 18856 --- [http-nio-8080-exec-1] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T15:32:57.444+05:30  INFO 18856 --- [http-nio-8080-exec-4] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T16:23:49.358+05:30  WARN 18856 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m29s196ms482µs400ns).
+2026-05-24T17:48:21.894+05:30  WARN 18856 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h10m32s249ms8µs700ns).
+2026-05-24T18:15:15.252+05:30  INFO 18856 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T18:15:15.277+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T18:15:15.362+05:30  INFO 18856 --- [http-nio-8080-exec-3] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:15:53.974+05:30  WARN 18856 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m1s469ms205µs500ns).
+2026-05-24T19:45:26.534+05:30  INFO 18856 --- [http-nio-8080-exec-7] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:45:26.560+05:30  INFO 18856 --- [http-nio-8080-exec-9] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:47:50.477+05:30  WARN 18856 --- [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<?> Food.App.demo.controller.AuthController.registerUser(Food.App.demo.dto.RegisterRequest) with 2 errors: [Field error in object 'registerRequest' on field 'password': rejected value [12345]; codes [Size.registerRequest.password,Size.password,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],2147483647,6]; default message [Password must be at least 6 characters]] [Field error in object 'registerRequest' on field 'username': rejected value [null]; codes [NotBlank.registerRequest.username,NotBlank.username,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.username,username]; arguments []; default message [username]]; default message [Username is required]] ]
+2026-05-24T19:48:28.368+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.UserService        : Attempting to register user: Musa
+2026-05-24T19:48:28.500+05:30  INFO 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.UserService        : User registered successfully: Musa
+2026-05-24T19:48:30.606+05:30 ERROR 18856 --- [http-nio-8080-exec-8] Food.App.demo.service.EmailService       : Failed to send email to musa@gmail.com. Error: Authentication failed. Logging email instead:
+Subject: Welcome to FoodApp!
+Body: Hello Musa,
+
+Thank you for registering on FoodApp. Your account has been successfully created.
+
+Happy Ordering!
+
+Best regards,
+FoodApp Team
+2026-05-24T19:50:05.475+05:30  INFO 18856 --- [http-nio-8080-exec-10] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:50:05.501+05:30  INFO 18856 --- [http-nio-8080-exec-2] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:50:05.614+05:30  INFO 18856 --- [http-nio-8080-exec-6] Food.App.demo.service.CartService        : Fetching cart for user: user
+2026-05-24T19:50:16.699+05:30  INFO 18856 --- [http-nio-8080-exec-3] Food.App.demo.service.UserService        : Authenticating user: musa
+2026-05-24T19:50:16.810+05:30  WARN 18856 --- [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2026-05-24T19:50:32.094+05:30  INFO 18856 --- [http-nio-8080-exec-4] Food.App.demo.service.UserService        : Authenticating user: Musa
+2026-05-24T19:50:32.214+05:30  WARN 18856 --- [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2026-05-24T19:50:36.624+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.UserService        : Authenticating user: Musa
+2026-05-24T19:50:36.741+05:30  INFO 18856 --- [http-nio-8080-exec-7] Food.App.demo.service.UserService        : User Musa authenticated successfully
+2026-05-24T19:50:36.809+05:30  INFO 18856 --- [http-nio-8080-exec-10] Food.App.demo.service.CartService        : Fetching cart for user: Musa
+2026-05-24T19:50:36.813+05:30  INFO 18856 --- [http-nio-8080-exec-6] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T19:50:36.834+05:30  INFO 18856 --- [http-nio-8080-exec-1] F.App.demo.service.RestaurantService     : Fetching all restaurants
+2026-05-24T21:00:18.681+05:30  WARN 18856 --- [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m23s436ms360µs700ns).
